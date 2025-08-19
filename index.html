@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 3</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+
+
+    <div class="container-fluid bg-light vh-100 d-flex justify-content-center align-items-center">
+
+                <div class="  w-75 border rounded-2 shadow-lg p-3">
+                    <h1 class=" text-center p-2 mb-4">قائمة المهام</h1>
+                    <form class="form w-100 bg-black p-3 rounded-2 shadow mb-3">
+                        <input type="text" class=" w-100 mb-1 text-end p-1 rounded-1 task-input" placeholder="المهمه">
+                        <input type="text" class=" w-100 mb-1 text-end p-1 rounded-1 day-input" placeholder="اليوم">
+                    </form>
+
+                    <button onclick="addTask()" class=" btn btn-primary mt-2">اضافة مهام</button>
+
+
+                    <table class=" table text-center align-middle mt-3 table-active table-hover table-bordered table-striped rounded-3 shadow">
+                        <thead class=" table-dark">
+                            <tr >
+                                <th class=" text-white">المهمه</th>
+                                <th class=" text-white">اليوم</th>
+                                <th class=" text-white">حذف</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+                        </tbody>
+                    </table>
+
+                </div>
+        
+    </div>
+
+
+
+
+    <script src="./js/bootstrap.bundle.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
